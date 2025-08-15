@@ -1,0 +1,122 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<meta charset="UTF-8"> 
+<title>My Personal Website</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<style> 
+* {
+  box-sizing: border-box;
+}
+
+body {
+    margin:0;
+}
+.header {
+  background-color: #ffffff;
+  text-align: center top;
+  padding: 10px;
+}
+
+p.pos_right {
+  position: relative;
+  text-align: center;
+  font-size: 20px;
+}
+
+.header h1 {
+  font-size: 50px;
+}
+
+.topnav {
+  overflow: hidden;
+  background-color: #000000;
+}
+
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 32px;
+  text-decoration: none;
+}
+
+.topnav a:hover {
+  background-color: #ffffff;
+  color: black;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+@media screen and (max-width: 600px) {
+ .column.side,.column.middle{
+    width: 100%;
+  }
+}
+
+.image-link {
+            display: inline-flex; 
+            flex-direction: column-reverse; 
+            align-items: center; 
+            text-decoration: none;           
+        }
+        .image-link img {
+            width: 100px;
+            height: 100px;
+            margin-bottom: 5px; 
+        }
+.spacing-img {
+            margin-right: 20px; 
+            width: 100px;
+            height: 100px;
+        }
+        .spacing-img:last-child {
+            margin-right: 0;
+        }
+
+</style> 
+</head> 
+<body>
+    
+<div class="header"></div>
+<h1 style="background-color: #09e8e8; margin: 0; padding: 20px; text-align: center;">欢迎来到我的网页</h1>
+<p style = "text-align: center;">20年匠心独具，致力于打造更实用的网站，欢迎来访！</p>
+<p id="date" class=pos_right></p>
+
+<script>
+document.getElementById("date").innerHTML = new Date().toLocaleString();
+setInterval(() => {
+    document.getElementById("date").innerHTML = new Date().toLocaleString();
+}, 1000);
+</script>
+
+<div class="topnav">
+  <a href="https://www.csgo.com.cn/show/index.html" target="_blank">csgo官网首页</a>
+  <a href="https://pvp.qq.com/web201605/herolist.shtml" target="_blank">王者官网首页</a>
+  <a href="https://jcc.qq.com/#/index" target="_blank">铲铲官网首页</a>
+  <a href="https://www.mcmod.cn/" target="_blank">MC百科首页</a>
+</div>
+
+<div>
+    <a href="https://www.baidu.com/" target="_blank" title="点击跳转百度网页" class="image-link">百度
+    <img src="1.png" alt="百度" style="margin-right: 30px; margin-left: 30px; width: 100px; height: 100px;">
+    </a>
+    <a href="https://www.taobao.com/" target="_blank" title="点击跳转淘宝网页" class="image-link">淘宝
+    <img src="2.png" alt="淘宝" style="margin-right: 30px; margin-left: 30px; width: 100px; height: 100px;">
+    </a>
+    <a href="https://www.jd.com/" target="_blank" title="点击跳转京东网页" class="image-link">京东
+    <img src="3.png" alt="京东" style="margin-right: 30px; margin-left: 30px; width: 100px; height: 100px;">
+    </a>
+    <a href="https://www.tmall.com/" target="_blank" title="点击跳转天猫网页" class="image-link">天猫
+    <img src="4.png" alt="天猫" style="margin-right: 30px; margin-left: 30px; width: 100px; height: 100px;">
+    </a>
+    <a href="https://www.amazon.cn/" target="_blank" title="点击跳转亚马逊网页" class="image-link">亚马逊
+    <img src="https://img.ixintu.com/upload/jpg/20210524/d67cd3b72e28f644271e7e17eee2c2cc_39694_800_378.jpg!ys" alt="亚马逊" style="margin-right: 30px; margin-left: 30px; width: 100px; height: 100px;">
+    </a>
+</div>
+</div>
